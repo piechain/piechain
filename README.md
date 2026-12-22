@@ -8,9 +8,9 @@
     </td>
     <td style="vertical-align: top;">
         𝔇umb　or　　<a href="https://pronouns.cc/@CEJ240">anyth else</a> 　^_^ <br>
-        ‎ ‎ ‎── ⟢ ・⸝⸝　　 18　 　 $${\color{#7a7984}Adult}$$ <br>
+        ‎ ‎ ‎── ⟢ ・⸝⸝　　 18　 　 Adult <br>
         ⠀⠀ <br>
-        　 　 <a href="https://rentry.co/yuder-">rentry</a>　 　　⠀<a href="https://hash8f2240.atabook.org">ata.org</a> <br>
+        　 　 <a href="https://rentry.co/yuder-">rentry</a>⠀⠀<a href="https://podoviper.carrd.co">crd</a>⠀⠀<a href="https://hash8f2240.atabook.org">ata.org</a> <br>
       　　　　　　<sub>(≖⩊≖)</sub>
       </div>
     </td>
